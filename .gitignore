@@ -1,0 +1,17 @@
+# Pastas de dados locais e uploads
+fotos_alunos/
+*.db
+*.sqlite
+*.sqlite3
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual (caso utilize)
+venv/
+env/
